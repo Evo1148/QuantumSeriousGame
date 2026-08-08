@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 0214547c59966fa4eabfaa47ae27397f
+  - enabled: 1
+    path: Assets/Scenes/Lobby.unity
+    guid: 34506568b31af5045954610fae5adf58
+  - enabled: 1
+    path: Assets/Scenes/Superposicion.unity
+    guid: a2eb8c2b4c4cee3478e4dd0a5c926a24
+  - enabled: 1
+    path: Assets/Scenes/WinSuperposicion.unity
+    guid: cfa76bc84a2b2a843a0a2ddb108d92e3
+  - enabled: 1
+    path: Assets/Scenes/Entrelazamiento.unity
+    guid: 8bee1e22a2c9fae44b3d979ee3ad6767
+  - enabled: 1
+    path: Assets/Scenes/WinEntrelazamiento.unity
+    guid: a54d3bbc88cad454bbaadc0ec32d5f47
+  - enabled: 1
+    path: Assets/Scenes/Medicion.unity
+    guid: 7d72a140bd5936141a2a1faa28206955
+  - enabled: 1
+    path: Assets/Scenes/WinMedicion.unity
+    guid: 57c96175f8bff9e4d888e153d9890e21
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
+  m_UseUCBPForAssetBundles: 0
